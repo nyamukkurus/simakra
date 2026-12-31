@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@media print {
+    body { background: white !important; }
+    header, aside, nav, .no-print, button { display: none !important; }
+    main { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+    .print-area { display: block !important; }
+    @page { margin: 18mm; }
+}
